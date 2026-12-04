@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite files
+*.db
+*.sqlite*
+
+# Local data & vector store artifacts (keep directory structure via .gitkeep)
+data/financial_reports/raw/*
+!data/financial_reports/raw/.gitkeep
+data/financial_reports/processed/*
+!data/financial_reports/processed/.gitkeep
+data/earnings_calls/raw/*
+!data/earnings_calls/raw/.gitkeep
+data/earnings_calls/processed/*
+!data/earnings_calls/processed/.gitkeep
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/sources_manifest.json
